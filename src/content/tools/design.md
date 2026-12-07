@@ -31,3 +31,4 @@ date: "2026-05-10"
 | 19 | [Uizard](https://uizard.io) | 免费/$12/月 | 线框图转设计 | 手绘草图秒变 UI 设计稿 |
 | 20 | [Visily](https://visily.ai) | 免费 | 截图转设计 | 把截图变成可编辑的设计稿 |
 | 21 | [igly.ai](https://igly.ai) | 免费积分 | AI 图像编辑 | 背景移除、局部重绘、图像放大和生成式填充 |
+| 22 | [帧灵 FrameSprite](https://cn.framesprite.com/) | 免费/订阅 | 2D 游戏精灵生成 | AI 生成 2D 序列帧动画与透明背景精灵图集，内置免费图集切片打包工具 |
