@@ -31,3 +31,4 @@ date: "2026-05-10"
 | 19 | [Uizard](https://uizard.io) | Free/$12/mo | Wireframe to design | Turn hand-drawn sketches into UI designs |
 | 20 | [Visily](https://visily.ai) | Free | Screenshot to design | Convert screenshots to editable designs |
 | 21 | [igly.ai](https://igly.ai) | Free credits | AI image editing | Background removal, inpainting, upscaling, and generative fill |
+| 22 | [FrameSprite](https://www.framesprite.com/) | Freemium | 2D game sprite generator | AI 2D sprite sheet animation & transparent asset generator with free browser sprite slicer/packer |
