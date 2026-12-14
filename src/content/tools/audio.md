@@ -30,3 +30,4 @@ date: "2026-05-10"
 | 18 | [Podcastle](https://podcastle.ai) | 免费/$12/月 | 播客工作室 | 在线播客录制+AI 后期一体 |
 | 19 | [Cleanvoice](https://cleanvoice.ai) | 免费 | 播客清理 | 自动去除播客中的嗯啊声 |
 | 20 | [Fathom](https://fathom.video) | 免费 | 会议录音总结 | AI 会议录音和自动摘要 |
+| — | [Pepys Transcribe](https://pepys.co/) | 注册送 60 分钟，之后按量付费 | 音视频转写、字幕导出 | 适合间歇性的访谈和播客转写，预购额度不过期 |
