@@ -31,3 +31,4 @@ date: "2026-05-10"
 | 19 | [Uizard](https://uizard.io) | Free/$12/mo | Wireframe to design | Turn hand-drawn sketches into UI designs |
 | 20 | [Visily](https://visily.ai) | Free | Screenshot to design | Convert screenshots to editable designs |
 | 21 | [igly.ai](https://igly.ai) | Free credits | AI image editing | Background removal, inpainting, upscaling, and generative fill |
+| 22 | [SpokesX](https://www.spokesx.com) | From $35/mo + Free tools | AI spokesperson & creative studio | Reusable virtual actors, prompt video/image studio, and 8 free browser planning tools |
