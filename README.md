@@ -30,6 +30,7 @@ Awesome AI 是一个 AI 行业资讯聚合站点，提供双语（中文/英文�
 | 音频语音 | [/ai/tools/audio](https://ai.doocs.org/ai/tools/audio) |
 | 数据分析 | [/ai/tools/data](https://ai.doocs.org/ai/tools/data) |
 | Agent 平台 | [/ai/tools/agent](https://ai.doocs.org/ai/tools/agent) |
+| [ReMynd](https://remyndai.com) | [remyndai.com](https://remyndai.com) |
 
 ### 模型排行
 
