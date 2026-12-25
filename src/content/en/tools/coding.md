@@ -30,3 +30,4 @@ date: "2026-05-10"
 | 18 | [Codium PR-Agent](https://pr-agent.com) | Open-source | Automated Code Review | Automated PR review and optimization |
 | 19 | [Sweep](https://sweep.dev) | Open-source/$80/mo | Auto Bug Fixing | AI engineer that turns issues into PRs |
 | 20 | [Devin](https://devin.ai) | $500/mo | Full-stack AI engineer | AI that can complete entire projects autonomously |
+| 21 | [9RouterX](https://9routerx.yanstd.dev) | Open-source | Self-hosted LLM gateway | Single-binary Go gateway with OpenAI/Anthropic/Gemini translation & failover for Claude Code/Cursor/Cline |
