@@ -30,3 +30,4 @@ date: "2026-05-10"
 | 18 | [Codium PR-Agent](https://pr-agent.com) | 开源免费 | 自动 Code Review | 自动化 PR 审查和优化建议 |
 | 19 | [Sweep](https://sweep.dev) | 开源/$80/月 | 自动改 Bug | 把 Issue 变成 PR 的 AI 工程师 |
 | 20 | [Devin](https://devin.ai) | $500/月 | 全栈 AI 工程师 | 能独立完成完整项目的 AI |
+| 21 | [9RouterX](https://9routerx.yanstd.dev) | 开源免费 | 本地自托管大模型网关 | 单文件 Go 网关，支持 OpenAI/Anthropic/Gemini 协议互转与故障切换，适配 Claude Code/Cursor/Cline |
