@@ -23,7 +23,7 @@ const items = [
     dateRaw: a.data.date,
     summary: extractSummary(a.body),
     tags: extractTags(a.body, TAG_MAP_ZH),
-    href: `/daily/${a.id.replace(".md", "")}`,
+    href: `/daily/${a.id}`,
   })),
   ...allWeekly.map(a => ({
     type: "weekly" as const,
@@ -32,7 +32,7 @@ const items = [
     dateRaw: a.data.date,
     summary: extractSummary(a.body),
     tags: extractTags(a.body, TAG_MAP_ZH),
-    href: `/weekly/${a.id.replace(".md", "")}`,
+    href: `/weekly/${a.id}`,
   })),
 ].sort((a, b) => b.dateRaw.localeCompare(a.dateRaw));
 ---

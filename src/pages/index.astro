@@ -24,7 +24,7 @@ function buildCard(article: any, type: "daily" | "weekly") {
     date: type === "weekly" ? formatWeekDate(article.data.date) : formatDateCn(article.data.date),
     summary: extractSummary(article.body),
     tags: extractTags(article.body, TAG_MAP_ZH),
-    href: `/${article.collection}/${article.id.replace(".md", "")}`,
+    href: `/${article.collection}/${article.id}`,
   };
 }
 
@@ -36,7 +36,7 @@ const latestTopic = topicsList.length > 0 ? {
   date: topicsList[0].data.date,
   summary: topicsList[0].data.summary || extractSummary(topicsList[0].body),
   tags: topicsList[0].data.tags || [],
-  href: `/topics/${topicsList[0].id.replace(".md", "")}`,
+  href: `/topics/${topicsList[0].id}`,
 } : null;
 
 const recentDaily = dailyList.slice(1, 6).map((a) => buildCard(a, "daily"));
@@ -47,7 +47,7 @@ const recentTopics = topicsList.slice(1, 4).map((a) => ({
   date: a.data.date,
   summary: a.data.summary || extractSummary(a.body),
   tags: a.data.tags || [],
-  href: `/topics/${a.id.replace(".md", "")}`,
+  href: `/topics/${a.id}`,
 }));
 ---
 

@@ -2,18 +2,18 @@
 import ContentLayout from "../../../layouts/ContentLayout.astro";
 import "../../../styles/global.css";
 import { t } from "../../../i18n/utils.ts";
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 
 export async function getStaticPaths() {
   const posts = await getCollection("tools");
   return posts.map((post) => ({
-    params: { slug: post.id.replace(/\.md$/, "") },
+    params: { slug: post.id },
     props: { post },
   }));
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content } = await render(post);
 ---
 
 

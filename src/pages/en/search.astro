@@ -32,13 +32,13 @@ const searchDocs: SearchDoc[] = en.map((e) => {
   let href = "";
   if (e.id.startsWith("daily/")) {
     type = "daily";
-    href = `/en/daily/${e.id.replace("daily/", "").replace(".md", "")}`;
+    href = `/en/daily/${e.id.replace("daily/", "")}`;
   } else if (e.id.startsWith("weekly/")) {
     type = "weekly";
-    href = `/en/weekly/${e.id.replace("weekly/", "").replace(".md", "")}`;
+    href = `/en/weekly/${e.id.replace("weekly/", "")}`;
   } else if (e.id.startsWith("topics/")) {
     type = "topic";
-    href = `/en/topics/${e.id.replace("topics/", "").replace(".md", "")}`;
+    href = `/en/topics/${e.id.replace("topics/", "")}`;
   }
   return {
     id: e.id,
@@ -80,6 +80,7 @@ const searchDocsJson = JSON.stringify(searchDocs);
 </BaseLayout>
 
 <script define:vars={{ docs: searchDocsJson }}>
+(function () {
   var searchDocs = JSON.parse(docs);
 
   var input = document.getElementById("search-input");
@@ -163,4 +164,5 @@ const searchDocsJson = JSON.stringify(searchDocs);
       input.focus();
     }
   });
+})();
 </script>

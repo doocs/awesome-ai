@@ -27,7 +27,7 @@ const modelCategories = [
 ];
 
 function getToolBySlug(slug: string) {
-  return allTools.find(t => t.id === `${slug}.md`);
+  return allTools.find(t => t.id === `${slug}`);
 }
 function getModelBySlug(slug: string) {
   return allModels.find(m => m.id === `${slug.replace("model-", "model-")}.md`);
