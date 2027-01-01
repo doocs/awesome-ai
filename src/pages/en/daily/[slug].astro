@@ -2,19 +2,19 @@
 import ContentLayout from "../../../layouts/ContentLayout.astro";
 import "../../../styles/global.css";
 import { t } from "../../../i18n/utils.ts";
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 
 export async function getStaticPaths() {
   const posts = await getCollection("en");
   const dailyPosts = posts.filter((p) => p.id.startsWith("daily/"));
   return dailyPosts.map((post) => ({
-    params: { slug: post.id.replace("daily/", "").replace(/\.md$/, "") },
+    params: { slug: post.id.replace("daily/", "") },
     props: { post },
   }));
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content } = await render(post);
 ---
 
 <ContentLayout title={post.data.title} description={post.data.summary || post.data.title} locale="en" currentPath="/en/daily">

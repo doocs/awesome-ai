@@ -2,19 +2,19 @@
 import ContentLayout from "../../../layouts/ContentLayout.astro";
 import "../../../styles/global.css";
 import { t } from "../../../i18n/utils.ts";
-import { getCollection } from "astro:content";
+import { getCollection, render } from "astro:content";
 
 export async function getStaticPaths() {
   const posts = await getCollection("en");
   const weeklyPosts = posts.filter((p) => p.id.startsWith("weekly/"));
   return weeklyPosts.map((post) => ({
-    params: { slug: post.id.replace("weekly/", "").replace(/\.md$/, "") },
+    params: { slug: post.id.replace("weekly/", "") },
     props: { post },
   }));
 }
 
 const { post } = Astro.props;
-const { Content } = await post.render();
+const { Content } = await render(post);
 
 function formatWeekDate(weekStr: string): string {
   return weekStr.replace("-w", " Week ");

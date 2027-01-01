@@ -38,7 +38,7 @@ const searchDocs: SearchDoc[] = [
     date: d.data.date,
     tags: d.data.tags || [],
     type: "daily" as const,
-    href: `/daily/${d.id.replace(".md", "")}`,
+    href: `/daily/${d.id}`,
   })),
   ...weekly.map((w) => ({
     id: w.id,
@@ -48,7 +48,7 @@ const searchDocs: SearchDoc[] = [
     date: w.data.date,
     tags: w.data.tags || [],
     type: "weekly" as const,
-    href: `/weekly/${w.id.replace(".md", "")}`,
+    href: `/weekly/${w.id}`,
   })),
   ...topics.map((t) => ({
     id: t.id,
@@ -58,7 +58,7 @@ const searchDocs: SearchDoc[] = [
     date: t.data.date,
     tags: t.data.tags || [],
     type: "topic" as const,
-    href: `/topics/${t.id.replace(".md", "")}`,
+    href: `/topics/${t.id}`,
   })),
 ];
 
@@ -90,6 +90,7 @@ const searchDocsJson = JSON.stringify(searchDocs);
 </BaseLayout>
 
 <script define:vars={{ docs: searchDocsJson }}>
+(function () {
   var searchDocs = JSON.parse(docs);
 
   var input = document.getElementById("search-input");
@@ -173,4 +174,5 @@ const searchDocsJson = JSON.stringify(searchDocs);
       input.focus();
     }
   });
+})();
 </script>

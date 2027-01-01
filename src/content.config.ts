@@ -1,7 +1,8 @@
 import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
 
 const daily = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/daily" }),
   schema: z.object({
     title: z.string(),
     date: z.string(),
@@ -11,7 +12,7 @@ const daily = defineCollection({
 });
 
 const weekly = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/weekly" }),
   schema: z.object({
     title: z.string(),
     date: z.string(),
@@ -21,7 +22,7 @@ const weekly = defineCollection({
 });
 
 const en = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/en" }),
   schema: z.object({
     title: z.string(),
     date: z.string(),
@@ -31,7 +32,7 @@ const en = defineCollection({
 });
 
 const topics = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/topics" }),
   schema: z.object({
     title: z.string(),
     date: z.string(),
@@ -42,7 +43,7 @@ const topics = defineCollection({
 });
 
 const tools = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/tools" }),
   schema: z.object({
     title: z.string(),
     icon: z.string(),
@@ -54,7 +55,7 @@ const tools = defineCollection({
 });
 
 const models = defineCollection({
-  type: "content",
+  loader: glob({ pattern: "**/*.md", base: "./src/content/models" }),
   schema: z.object({
     title: z.string(),
     icon: z.string(),
