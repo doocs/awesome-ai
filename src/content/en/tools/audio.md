@@ -30,3 +30,4 @@ date: "2026-05-10"
 | 18 | [Podcastle](https://podcastle.ai) | Free/$12/mo | Podcast studio | Online podcast recording + AI post-production |
 | 19 | [Cleanvoice](https://cleanvoice.ai) | Free | Podcast cleaning | Auto-remove filler words from podcasts |
 | 20 | [Fathom](https://fathom.video) | Free | Meeting summaries | AI meeting recording and auto-summarization |
+| — | [Pepys Transcribe](https://pepys.co/) | 60 minutes at signup, then pay-as-you-go | Audio and video transcription, subtitle export | Useful for occasional interviews and podcast backlogs with credits that do not expire |
